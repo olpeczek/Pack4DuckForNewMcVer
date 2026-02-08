@@ -1,0 +1,21 @@
+{
+    "pack": {
+        "description": [
+          {"text": " b", "color": "#FF2E00"},
+          {"text": "y ", "color": "#FF3D00"},
+          {"text": "o", "color": "#FF4D00"},
+          {"text": "l", "color": "#FF5C00"},
+          {"text": "p", "color": "#FF6B00"},
+          {"text": "e", "color": "#FF7A00"},
+          {"text": "c", "color": "#FF8A00"},
+          {"text": "z", "color": "#FF9900"},
+          {"text": "e", "color": "#FFA800"},
+          {"text": "k", "color": "#FFB800"},
+          {"text": "!", "color": "#FFC700"},
+          "\n",
+          {"text": "(the best txt)", "color": "#2D007F"}
+],
+        "min_format":75,
+        "max_format":75
+    }
+}
